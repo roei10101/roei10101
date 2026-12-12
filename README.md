@@ -19,8 +19,6 @@ disclosure - and I build full-stack, containerized systems with a focus on secur
 | :--- | :--- | :--- |
 | [**promptgate**](https://github.com/roei10101/promptgate) | Security gateway for LLM APIs: a reverse proxy that blocks or redacts credentials in prompts before they leave the network, with request IDs, access logs and fail-closed inspection | Go (standard library) · GitHub Actions · GoReleaser |
 | [**injecteval**](https://github.com/roei10101/injecteval) | Harness for measuring indirect prompt injection against tool-using LLM agents: sandboxed tools, deterministic graders, pluggable defenses, HTML reports | Python · OpenAI-compatible APIs · pytest |
-| [**SmartBrain**](https://github.com/roei10101/SmartBrain) | Student "second brain" - tasks, notes, schedule and grades - with a full deployment story: CI/CD, Kubernetes, Prometheus metrics | FastAPI · React · PostgreSQL · Docker · Kubernetes |
-| [**Smart-Stock**](https://github.com/roei10101/Smart-Stock) | Inventory, sales and finance management for a small business, with JWT security and an analytics dashboard | Spring Boot · React · PostgreSQL · Docker |
 
 ## Tech
 
