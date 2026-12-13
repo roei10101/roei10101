@@ -17,6 +17,7 @@ disclosure - and I build full-stack, containerized systems with a focus on secur
 
 | Project | What it is | Stack | Try it |
 | :--- | :--- | :--- | :--- |
+| [**scanhub**](https://github.com/roei10101/scanhub) | Backend service that runs toolsentry and injecteval scans as background jobs: JWT auth, a Redis queue that recovers jobs from crashed workers, PostgreSQL with embedded migrations, OpenAPI 3.1 docs | Go · PostgreSQL · Redis · Docker Compose | [API docs](https://github.com/roei10101/scanhub/blob/main/api/openapi.yaml) |
 | [**promptgate**](https://github.com/roei10101/promptgate) | Security gateway for LLM APIs: a reverse proxy that blocks or redacts credentials in prompts before they leave the network, with request IDs, access logs and fail-closed inspection | Go (standard library) · GitHub Actions · GoReleaser | [playground](https://promptgate-playground.vercel.app) |
 | [**toolsentry**](https://github.com/roei10101/toolsentry) | Static scanner for MCP tool definitions: flags tool poisoning, hidden Unicode, credential-file references, exfiltration wording and tool shadowing, with SARIF output for code scanning | Go (standard library) · SARIF · GitHub Actions | [playground](https://toolsentry.vercel.app) |
 | [**pqscan**](https://github.com/roei10101/pqscan) | Post-quantum readiness scanner: finds RSA, ECC, Diffie-Hellman and legacy crypto in code, TLS configs, certificates and SSH keys, and maps each finding to ML-KEM / ML-DSA replacements, with SARIF for code scanning | Go (standard library) · SARIF · GitHub Actions | [example](https://github.com/roei10101/pqscan/tree/main/examples/legacy-service) |
@@ -24,4 +25,4 @@ disclosure - and I build full-stack, containerized systems with a focus on secur
 
 ## Tech
 
-`Python` `Go` `Java` `TypeScript` `React` `FastAPI` `Spring Boot` `PostgreSQL` `Docker` `Kubernetes` `GitHub Actions` `Linux` `Git`
+`Python` `Go` `Java` `TypeScript` `React` `FastAPI` `Spring Boot` `PostgreSQL` `Redis` `Docker` `Kubernetes` `GitHub Actions` `Linux` `Git`
