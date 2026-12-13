@@ -19,6 +19,7 @@ disclosure - and I build full-stack, containerized systems with a focus on secur
 | :--- | :--- | :--- | :--- |
 | [**promptgate**](https://github.com/roei10101/promptgate) | Security gateway for LLM APIs: a reverse proxy that blocks or redacts credentials in prompts before they leave the network, with request IDs, access logs and fail-closed inspection | Go (standard library) · GitHub Actions · GoReleaser | [playground](https://promptgate-playground.vercel.app) |
 | [**toolsentry**](https://github.com/roei10101/toolsentry) | Static scanner for MCP tool definitions: flags tool poisoning, hidden Unicode, credential-file references, exfiltration wording and tool shadowing, with SARIF output for code scanning | Go (standard library) · SARIF · GitHub Actions | [playground](https://toolsentry.vercel.app) |
+| [**pqscan**](https://github.com/roei10101/pqscan) | Post-quantum readiness scanner: finds RSA, ECC, Diffie-Hellman and legacy crypto in code, TLS configs, certificates and SSH keys, and maps each finding to ML-KEM / ML-DSA replacements, with SARIF for code scanning | Go (standard library) · SARIF · GitHub Actions | [example](https://github.com/roei10101/pqscan/tree/main/examples/legacy-service) |
 | [**injecteval**](https://github.com/roei10101/injecteval) | Harness for measuring indirect prompt injection against tool-using LLM agents: sandboxed tools, deterministic graders, pluggable defenses, HTML reports | Python · OpenAI-compatible APIs · pytest | [scenarios](https://injecteval.vercel.app) |
 
 ## Tech
