@@ -10,7 +10,7 @@ disclosure - and I build full-stack, containerized systems with a focus on secur
 ## What I work on
 
 - **AI security** - evaluation scenarios for LLM agents with seeded environments and automated graders; 20+ evaluation packages authored
-- **Backend & full-stack** - Python / FastAPI, Java / Spring Boot, PostgreSQL
+- **Backend** - Go, Python / FastAPI, Java / Spring Boot, PostgreSQL
 - **DevOps** - Docker, CI/CD with GitHub Actions, health checks and monitoring
 
 ## Projects
