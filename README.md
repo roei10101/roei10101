@@ -1,6 +1,6 @@
 # Hi, I'm Roei 👋
 
-**Software Engineering student at Afeka (Cyber & AI track) and AI Safety Evaluation Engineer.**
+**Software Engineering student at Afeka (Cyber & AI track) and AI Security Researcher.**
 
 I design red-team evaluations for tool-using LLM agents - indirect prompt injection and private-data
 disclosure - and I build full-stack, containerized systems with a focus on security and operations.
