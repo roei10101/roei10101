@@ -3,7 +3,7 @@
 **Software Engineering student at Afeka (Cyber & AI track) and AI Security Researcher.**
 
 I design red-team evaluations for tool-using LLM agents - indirect prompt injection and private-data
-disclosure - and I build full-stack, containerized systems with a focus on security and operations.
+disclosure - and I build containerized backend services with a focus on security and operations.
 
 📍 Tel Aviv, Israel  ·  💼 [LinkedIn](https://www.linkedin.com/in/roei-duenyas)  ·  Open to student and junior roles in software, DevOps and AI security
 
