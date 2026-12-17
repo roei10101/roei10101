@@ -23,6 +23,11 @@ disclosure - and I build containerized backend services with a focus on security
 | [**pqscan**](https://github.com/roei10101/pqscan) | Post-quantum readiness scanner: finds RSA, ECC, Diffie-Hellman and legacy crypto in code, TLS configs, certificates and SSH keys, and maps each finding to ML-KEM / ML-DSA replacements, with SARIF for code scanning | Go (standard library) · SARIF · GitHub Actions | [example](https://github.com/roei10101/pqscan/tree/main/examples/legacy-service) |
 | [**injecteval**](https://github.com/roei10101/injecteval) | Harness for measuring indirect prompt injection against tool-using LLM agents: sandboxed tools, deterministic graders, pluggable defenses, HTML reports | Python · OpenAI-compatible APIs · pytest | [scenarios](https://injecteval.roeiduenyas.dev) |
 
+## Recent releases
+
+- **toolsentry [v0.2.0](https://github.com/roei10101/toolsentry/releases/tag/v0.2.0)** (Dec 2026) - per-project config file with suppressions and severity overrides, look-alike tool name detection, prebuilt binaries for Linux, macOS and Windows
+- **pqscan [v0.2.0](https://github.com/roei10101/pqscan/releases/tag/v0.2.0)** (Dec 2026) - a GitHub Action that uploads SARIF to code scanning, C/C++ OpenSSL detection, DER certificates and keys
+
 ## Tech
 
 `Python` `Go` `Java` `FastAPI` `Spring Boot` `PostgreSQL` `Redis` `Docker` `GitHub Actions` `Linux` `Git`
