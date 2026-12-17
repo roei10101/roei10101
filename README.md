@@ -25,8 +25,8 @@ disclosure - and I build containerized backend services with a focus on security
 
 ## Recent releases
 
-- **toolsentry [v0.2.0](https://github.com/roei10101/toolsentry/releases/tag/v0.2.0)** (Dec 2026) - per-project config file with suppressions and severity overrides, look-alike tool name detection, prebuilt binaries for Linux, macOS and Windows
-- **pqscan [v0.2.0](https://github.com/roei10101/pqscan/releases/tag/v0.2.0)** (Dec 2026) - a GitHub Action that uploads SARIF to code scanning, C/C++ OpenSSL detection, DER certificates and keys
+- **toolsentry [v0.3.0](https://github.com/roei10101/toolsentry/releases/tag/v0.3.0)** (Dec 2026) - scans a live MCP server over stdio (`-exec`), on top of v0.2.0's config file, look-alike tool name detection and prebuilt binaries
+- **pqscan [v0.3.0](https://github.com/roei10101/pqscan/releases/tag/v0.3.0)** (Dec 2026) - probes live TLS endpoints for X25519MLKEM768 support (`-tls`), first release with prebuilt binaries
 
 ## Tech
 
