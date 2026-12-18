@@ -25,7 +25,7 @@ disclosure - and I build containerized backend services with a focus on security
 
 ## Recent releases
 
-- **toolsentry [v0.3.0](https://github.com/roei10101/toolsentry/releases/tag/v0.3.0)** (Dec 2026) - scans a live MCP server over stdio (`-exec`), on top of v0.2.0's config file, look-alike tool name detection and prebuilt binaries
+- **toolsentry [v0.4.0](https://github.com/roei10101/toolsentry/releases/tag/v0.4.0)** (Dec 2026) - pins tool definitions and flags rug-pulls when a server changes a reviewed tool (`-pins`, TS007), on top of v0.3.0's live stdio scan (`-exec`)
 - **pqscan [v0.3.0](https://github.com/roei10101/pqscan/releases/tag/v0.3.0)** (Dec 2026) - probes live TLS endpoints for X25519MLKEM768 support (`-tls`), first release with prebuilt binaries
 
 ## Tech
