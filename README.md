@@ -29,6 +29,12 @@ disclosure - and I build containerized backend services with a focus on security
 - **toolsentry [v0.4.0](https://github.com/roei10101/toolsentry/releases/tag/v0.4.0)** (Dec 2026) - pins tool definitions and flags rug-pulls when a server changes a reviewed tool (`-pins`, TS007), on top of v0.3.0's live stdio scan (`-exec`)
 - **pqscan [v0.3.0](https://github.com/roei10101/pqscan/releases/tag/v0.3.0)** (Dec 2026) - probes live TLS endpoints for X25519MLKEM768 support (`-tls`), first release with prebuilt binaries
 
+## Open-source contributions
+
+- **[securego/gosec #1881](https://github.com/securego/gosec/pull/1881)** (merged) - taint analysis now honors sanitizers called inside helper functions, which removed a G710 false positive
+- **[anchore/syft #5773](https://github.com/anchore/syft/pull/5773)** (in review) - Dart cataloger reads exact SDK versions from `pubspec.lock`, so Flutter shows up in the SBOM again
+- **[bridgecrewio/checkov #7984](https://github.com/bridgecrewio/checkov/pull/7984)** (in review) - CKV_AWS_71 accepts the `aws_redshift_logging` resource that AWS provider v6 uses instead of the removed `logging` block
+
 ## Tech
 
 `Python` `Go` `Java` `FastAPI` `Spring Boot` `PostgreSQL` `Redis` `Docker` `GitHub Actions` `Linux` `Git`
