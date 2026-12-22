@@ -25,6 +25,7 @@ disclosure - and I build containerized backend services with a focus on security
 
 ## Recent releases
 
+- **pqscan [v0.4.0](https://github.com/roei10101/pqscan/releases/tag/v0.4.0)** (Dec 2026) - exports findings as a CycloneDX 1.6 cryptography bill of materials (CBOM), and now reads Rust and C# sources, Java keystores and PKCS #12 files
 - **promptgate [v0.3.0](https://github.com/roei10101/promptgate/releases/tag/v0.3.0)** (Dec 2026) - catches system-prompt canaries leaking in responses, including streamed (SSE) ones split across tokens, plus a model allow-list, per-detector actions and Prometheus metrics
 - **injecteval [v0.2.0](https://github.com/roei10101/injecteval/releases/tag/v0.2.0)** (Dec 2026) - `toolguard`, a task-scoped tool policy that refuses actions the user never asked for, exposure tracking, and JUnit output for CI
 - **scanhub [v0.2.0](https://github.com/roei10101/scanhub/releases/tag/v0.2.0)** (Dec 2026) - signed `scan.finished` callbacks (HMAC-SHA256) with an SSRF guard checked after DNS resolution, on top of v0.1.0's Redis job queue with crash recovery
