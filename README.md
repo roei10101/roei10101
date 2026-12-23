@@ -13,23 +13,47 @@ disclosure - and I build containerized backend services with a focus on security
 - **Backend** - Go, Python / FastAPI, Java / Spring Boot, PostgreSQL
 - **DevOps** - Docker, CI/CD with GitHub Actions, health checks and monitoring
 
-## Projects
+## Post-quantum cryptography
 
-| Project | What it is | Stack | Try it |
-| :--- | :--- | :--- | :--- |
-| [**scanhub**](https://github.com/roei10101/scanhub) | Backend service that runs toolsentry and injecteval scans as background jobs: JWT auth with rotating refresh tokens, a Redis queue that retries with backoff and recovers jobs from crashed workers, cancellation of running scans, Prometheus metrics, PostgreSQL with embedded migrations, OpenAPI 3.1 docs | Go · PostgreSQL · Redis · Docker Compose | [live API](https://scanhub.roeiduenyas.dev/docs) |
-| [**promptgate**](https://github.com/roei10101/promptgate) | Security gateway for LLM APIs: a reverse proxy that blocks or redacts credentials in prompts before they leave the network, with request IDs, access logs and fail-closed inspection | Go (standard library) · GitHub Actions · GoReleaser | [playground](https://promptgate.roeiduenyas.dev) |
-| [**toolsentry**](https://github.com/roei10101/toolsentry) | Scanner for MCP tool definitions, read from files or listed by a live server over stdio or Streamable HTTP: flags tool poisoning, hidden Unicode, credential-file references, exfiltration wording and tool shadowing, pins reviewed tools to catch rug-pulls, with SARIF output for code scanning | Go (standard library) · SARIF · GitHub Actions | [playground](https://toolsentry.roeiduenyas.dev) |
-| [**pqscan**](https://github.com/roei10101/pqscan) | Post-quantum readiness scanner: finds RSA, ECC, Diffie-Hellman and legacy crypto in code, TLS configs, certificates and SSH keys, and maps each finding to ML-KEM / ML-DSA replacements, with SARIF for code scanning | Go (standard library) · SARIF · GitHub Actions | [example](https://github.com/roei10101/pqscan/tree/main/examples/legacy-service) |
-| [**injecteval**](https://github.com/roei10101/injecteval) | Harness for measuring indirect prompt injection against tool-using LLM agents: sandboxed tools, deterministic graders, pluggable defenses, HTML reports | Python · OpenAI-compatible APIs · pytest | [scenarios](https://injecteval.roeiduenyas.dev) |
+**[pqassay](https://github.com/roei10101/pqassay)** · Python, Docker, GitHub Actions ·
+[Marketplace](https://github.com/marketplace/actions/pqassay) · [demo pull requests](https://github.com/roei10101/pqassay-demo) ·
+[![release](https://img.shields.io/github/v/release/roei10101/pqassay?label=)](https://github.com/roei10101/pqassay/releases/latest)\
+A pull request gate for post-quantum migrations. It builds the app from the pull request in an isolated container and
+runs real TLS and SSH handshakes against it with OpenSSL, Go, rustls, Java, BoringSSL and OpenSSH, so a dropped fallback
+or a silent downgrade is caught before the merge. When it suggests a fix, it has already re-run every check with it.
 
-## Recent releases
+**[pqscan](https://github.com/roei10101/pqscan)** · Go, standard library only ·
+[example](https://github.com/roei10101/pqscan/tree/main/examples/legacy-service) ·
+[![release](https://img.shields.io/github/v/release/roei10101/pqscan?label=)](https://github.com/roei10101/pqscan/releases/latest)\
+The step before that: an inventory. It finds RSA, elliptic-curve and legacy crypto in source code, TLS configs, certificates
+and SSH keys, and maps each finding to its ML-KEM or ML-DSA replacement. Exports SARIF and a CycloneDX CBOM.
 
-- **promptgate [v0.4.0](https://github.com/roei10101/promptgate/releases/tag/v0.4.0)** (Dec 2026) - gives each client its own key and rate limit while the provider key stays at the gateway, reads its policy from a JSON file, and flags prompt injection in tool results, on top of v0.3.0's canary scan of responses
-- **toolsentry [v0.6.0](https://github.com/roei10101/toolsentry/releases/tag/v0.6.0)** (Dec 2026) - runs as a GitHub Action or a pre-commit hook, and findings carry line numbers so code scanning annotates the exact line, on top of v0.5.0's remote server scans (`-url`) and misleading-hint checks (TS008)
-- **pqscan [v0.4.0](https://github.com/roei10101/pqscan/releases/tag/v0.4.0)** (Dec 2026) - exports findings as a CycloneDX 1.6 cryptography bill of materials (CBOM), and now reads Rust and C# sources, Java keystores and PKCS #12 files
-- **injecteval [v0.2.0](https://github.com/roei10101/injecteval/releases/tag/v0.2.0)** (Dec 2026) - `toolguard`, a task-scoped tool policy that refuses actions the user never asked for, exposure tracking, and JUnit output for CI
-- **scanhub [v0.2.0](https://github.com/roei10101/scanhub/releases/tag/v0.2.0)** (Dec 2026) - signed `scan.finished` callbacks (HMAC-SHA256) with an SSRF guard checked after DNS resolution, on top of v0.1.0's Redis job queue with crash recovery
+## AI agent security
+
+**[scanhub](https://github.com/roei10101/scanhub)** · Go, PostgreSQL, Redis, Docker Compose ·
+[live API](https://scanhub.roeiduenyas.dev/docs) ·
+[![release](https://img.shields.io/github/v/release/roei10101/scanhub?label=)](https://github.com/roei10101/scanhub/releases/latest)\
+A backend service that runs toolsentry and injecteval as background jobs. The Redis queue recovers jobs from crashed
+workers, refresh tokens rotate and revoke on reuse, and finished scans are announced with signed webhooks.
+
+**[toolsentry](https://github.com/roei10101/toolsentry)** · Go, standard library only ·
+[playground](https://toolsentry.roeiduenyas.dev) ·
+[![release](https://img.shields.io/github/v/release/roei10101/toolsentry?label=)](https://github.com/roei10101/toolsentry/releases/latest)\
+A scanner for MCP tool definitions, from a file or a live server. It flags hidden instructions, invisible Unicode and
+exfiltration wording, and pins reviewed tools so a later change is noticed. Runs as a CLI, a GitHub Action or a pre-commit hook.
+
+**[injecteval](https://github.com/roei10101/injecteval)** · Python ·
+[scenarios](https://injecteval.roeiduenyas.dev) ·
+[![release](https://img.shields.io/github/v/release/roei10101/injecteval?label=)](https://github.com/roei10101/injecteval/releases/latest)\
+A harness that measures indirect prompt injection by what the agent did, not by what a second model thinks of it.
+I ran 910 trials on four small open models: none of the defenses I tried got close to zero, and the keyword filter also broke
+ordinary tasks. [Read the results](https://github.com/roei10101/injecteval/blob/main/docs/results/2026-12-small-open-models.md).
+
+**[promptgate](https://github.com/roei10101/promptgate)** · Go, standard library only ·
+[playground](https://promptgate.roeiduenyas.dev) ·
+[![release](https://img.shields.io/github/v/release/roei10101/promptgate?label=)](https://github.com/roei10101/promptgate/releases/latest)\
+A gateway between applications and an LLM API. It blocks or redacts credentials before a prompt leaves the network, watches
+responses for leaked system prompts, and gives each client its own key and rate limit.
 
 ## Open-source contributions
 
