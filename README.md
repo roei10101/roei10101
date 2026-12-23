@@ -9,6 +9,11 @@ in Go and Python, and I care about what happens when a worker crashes or a key l
 Tel Aviv, Israel · [roeiduenyas.dev](https://roeiduenyas.dev) · [LinkedIn](https://www.linkedin.com/in/roei-duenyas) ·
 Open to student and junior roles in software, DevOps and AI security
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
+  <img src="assets/overview-light.svg" width="860" alt="Where each project sits. AI agents: toolsentry checks MCP tools before the agent loads them, promptgate stops credentials on the way to the LLM API, injecteval attacks the agent and grades what it did, and scanhub runs both scanners as background jobs. Post-quantum: pqscan finds classical cryptography in a codebase, and pqassay tests the migration pull request before it is merged.">
+</picture>
+
 ## Post-quantum cryptography
 
 **[pqassay](https://github.com/roei10101/pqassay)** · Python, Docker, GitHub Actions ·
