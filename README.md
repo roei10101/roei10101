@@ -1,17 +1,13 @@
-# Hi, I'm Roei 👋
+# Roei Duenyas
 
 **Software Engineering student at Afeka (Cyber & AI track) and AI Security Researcher.**
 
-I design red-team evaluations for tool-using LLM agents - indirect prompt injection and private-data
-disclosure - and I build containerized backend services with a focus on security and operations.
+I build tools that test whether security claims hold up: whether an AI agent can be hijacked by the text it reads,
+and whether a post-quantum migration still works when real clients connect. Around them I build backend services
+in Go and Python, and I care about what happens when a worker crashes or a key leaks.
 
-📍 Tel Aviv, Israel  ·  💼 [LinkedIn](https://www.linkedin.com/in/roei-duenyas)  ·  Open to student and junior roles in software, DevOps and AI security
-
-## What I work on
-
-- **AI security** - evaluation scenarios for LLM agents with seeded environments and automated graders; 20+ evaluation packages authored
-- **Backend** - Go, Python / FastAPI, Java / Spring Boot, PostgreSQL
-- **DevOps** - Docker, CI/CD with GitHub Actions, health checks and monitoring
+Tel Aviv, Israel · [roeiduenyas.dev](https://roeiduenyas.dev) · [LinkedIn](https://www.linkedin.com/in/roei-duenyas) ·
+Open to student and junior roles in software, DevOps and AI security
 
 ## Post-quantum cryptography
 
@@ -57,10 +53,12 @@ responses for leaked system prompts, and gives each client its own key and rate 
 
 ## Open-source contributions
 
-- **[securego/gosec #1881](https://github.com/securego/gosec/pull/1881)** (merged) - taint analysis now honors sanitizers called inside helper functions, which removed a G710 false positive
-- **[anchore/syft #5773](https://github.com/anchore/syft/pull/5773)** (in review) - Dart cataloger reads exact SDK versions from `pubspec.lock`, so Flutter shows up in the SBOM again
-- **[bridgecrewio/checkov #7984](https://github.com/bridgecrewio/checkov/pull/7984)** (in review) - CKV_AWS_71 accepts the `aws_redshift_logging` resource that AWS provider v6 uses instead of the removed `logging` block
+- **[securego/gosec #1881](https://github.com/securego/gosec/pull/1881)** (merged): taint analysis honors sanitizers called inside helper functions, which removed a false positive
+- **[anchore/syft #5773](https://github.com/anchore/syft/pull/5773)** (in review): exact Dart SDK versions are read from `pubspec.lock`, so Flutter shows up in the SBOM again
+- **[bridgecrewio/checkov #7984](https://github.com/bridgecrewio/checkov/pull/7984)** (in review): the Redshift logging check accepts the resource that AWS provider v6 uses
 
-## Tech
+## Background
 
-`Python` `Go` `Java` `FastAPI` `Spring Boot` `PostgreSQL` `Redis` `Docker` `GitHub Actions` `Linux` `Git`
+- **AI red teaming:** 20+ evaluation packages for tool-using LLM agents, with seeded environments and automated graders
+- **Backend:** Go, Python (FastAPI), Java (Spring Boot), PostgreSQL, Redis
+- **DevOps:** Docker, GitHub Actions, Linux, monitoring
