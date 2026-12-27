@@ -59,7 +59,8 @@ responses for leaked system prompts, and gives each client its own key and rate 
 ## Code scanning
 
 **[sarif-diff](https://github.com/roei10101/sarif-diff)** · TypeScript, React ·
-[example](https://github.com/roei10101/sarif-diff/tree/main/examples)\
+[example](https://github.com/roei10101/sarif-diff/tree/main/examples) ·
+[![release](https://img.shields.io/github/v/release/roei10101/sarif-diff?label=)](https://github.com/roei10101/sarif-diff/releases/latest)\
 Shows what a change did to a project's security findings: which are new, which are fixed and which were there all along.
 It reads the SARIF files that most scanners write, as a page that never uploads them and as a CI gate for new findings only.
 
