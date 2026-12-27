@@ -56,6 +56,13 @@ ordinary tasks. [Read the results](https://github.com/roei10101/injecteval/blob/
 A gateway between applications and an LLM API. It blocks or redacts credentials before a prompt leaves the network, watches
 responses for leaked system prompts, and gives each client its own key and rate limit.
 
+## Code scanning
+
+**[sarif-diff](https://github.com/roei10101/sarif-diff)** · TypeScript, React ·
+[example](https://github.com/roei10101/sarif-diff/tree/main/examples)\
+Shows what a change did to a project's security findings: which are new, which are fixed and which were there all along.
+It reads the SARIF files that most scanners write, as a page that never uploads them and as a CI gate for new findings only.
+
 ## Open-source contributions
 
 - **[securego/gosec #1881](https://github.com/securego/gosec/pull/1881)** (merged): taint analysis honors sanitizers called inside helper functions, which removed a false positive
@@ -66,4 +73,5 @@ responses for leaked system prompts, and gives each client its own key and rate 
 
 - **AI red teaming:** 20+ evaluation packages for tool-using LLM agents, with seeded environments and automated graders
 - **Backend:** Go, Python (FastAPI), Java (Spring Boot), PostgreSQL, Redis
+- **Frontend:** TypeScript, React
 - **DevOps:** Docker, GitHub Actions, Linux, monitoring
