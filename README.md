@@ -26,8 +26,9 @@ or a silent downgrade is caught before the merge. When it suggests a fix, it has
 **[pqscan](https://github.com/roei10101/pqscan)** · Go, standard library only ·
 [example](https://github.com/roei10101/pqscan/tree/main/examples/legacy-service) ·
 [![release](https://img.shields.io/github/v/release/roei10101/pqscan?label=)](https://github.com/roei10101/pqscan/releases/latest)\
-The step before that: an inventory. It finds RSA, elliptic-curve and legacy crypto in source code, TLS configs, certificates
-and SSH keys, and maps each finding to its ML-KEM or ML-DSA replacement. Exports SARIF and a CycloneDX CBOM.
+The step before that: an inventory. It finds RSA, elliptic-curve and legacy crypto in source code, Terraform, TLS and SSH
+configs, certificates and live servers, and maps each finding to its ML-KEM or ML-DSA replacement. Exports SARIF and a
+CycloneDX CBOM.
 
 ## AI agent security
 
@@ -54,7 +55,7 @@ ordinary tasks. [Read the results](https://github.com/roei10101/injecteval/blob/
 [playground](https://promptgate.roeiduenyas.dev) ·
 [![release](https://img.shields.io/github/v/release/roei10101/promptgate?label=)](https://github.com/roei10101/promptgate/releases/latest)\
 A gateway between applications and an LLM API. It blocks or redacts credentials before a prompt leaves the network, watches
-responses for leaked system prompts, and gives each client its own key and rate limit.
+responses for leaked system prompts, gives each client its own key and rate limit, and keeps a tamper-evident audit log.
 
 ## Code scanning
 
